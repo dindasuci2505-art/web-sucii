@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Caffe | Caffe SHeduluran</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+<style>
+  html{
+    scroll-behavior:smooth;
+  }
+</style>
+
+  <body>
+    <!-- mobile menu -->
+     <div id="mobileMenu" class="bg-black text-white h-screen w-full fixed hidden text-2xl gap-y-3" onclick="closeMobileMenu()">
+            <a href="#home" class="hover:text-orange-500">Home</a>
+            <a href="#about" class="hover:text-orange-500">About</a>
+            <a href="#product" class="hover:text-orange-500">Product</a>
+            <a href="#contact" class="hover:text-orange-500">Contact</a>
+     </div>
+     <!-- end of mobile menu -->
+    <!-- NAV SECTION -->
+    <div class="pt-4 mb-4">
+      <div class="container mx-auto flex items-center">
+        <div class="w-6/12 ps-2">
+          <h1 class="text-2xl font-bold">Y.Caffe</h1>
+        </div>
+
+        <div class="w-6/12 text-right">
+          <span class="pe-2 text-xl md:hidden hover:cursor-pointer" onclick="openMobileMenu()">&#9776;</span>
+          <div class="space-x-3 hidden md:block">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#product">Product</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END NAV SECTION -->
+
+    <!-- BANNER SECTION -->
+    <div id="home"class="bg-[url('images/warkop.jpg')] h-96 bg-cover bg-center">
+      <div class="bg-black/50 h-full flex justify-center items-center">
+        <!-- BOX TENGAH -->
+        <div class="w-72 md:w-1/2 border-white p-4 space-y-3 rounded-lg">
+          <h1 class="text-white text-center text-2xl font-semibold">
+            Warkop Seduluran
+          </h1>
+          <p class="text-white text-center md:hidden">
+            Warkop Seduluran
+            Cocok buat nongkrong bareng teman atau ngerjain tugas.
+            Suasananya nyaman dan sederhana.
+            Datang sekali, pasti pengen balik lagi.
+          </p>
+          </p> <p class="text-white text-center hidden md:block">
+            Warkop Seduluran
+            Cocok buat nongkrong bareng teman atau ngerjain tugas.
+            Suasananya nyaman dan sederhana.
+            Datang sekali, pasti pengen balik lagi.
+          </p>
+          <button
+            class="block mx-auto text-white text-sm px-4 py-2 border border-white rounded-lg bg-transparent"
+          >
+            See Product
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- and banner section -->
+
+     <!-- open/close section-->
+      <div class="p-3">
+        <div>
+            <h2 class="text-center text-slate-900 mb-3 hidden md:block text-3xl">Come In!!!</h2>
+        </div>
+        <div class="flex flex-col md:flex-row items-center text-center gap-3 place-content-evenly">
+            <div class="text-slate-800">
+                <span class="block text-xl">Open Order</span>
+                <span class="block text-2x1">08:00</span>
+            </div>
+            <div class="text-slate-800">
+                <span class="block text-xl">close Order</span>
+                <span class="block text-2x1">00.00</span>
+            </div>
+        </div>
+      </div>
+      <!-- and of open/close section-->
+
+      <!-- about us section -->
+      <div id="about" class="p-5 bg-yellow-800 ">
+        <div class="container mx-auto text-white space-y-3">
+          <h2 class="text-2xl textcenter text-center">Tentang Kami</h2>
+          <p class="text-center">
+           Warkop Seduluran adalah caffe sederhana dengan rasa istimewa.
+             Menyajikan kopi pilihan, minuman hangat, dan camilan favorit yang pas untuk nongkrong, ngobrol, maupun ngerjain tugas. Tempat nyaman, harga bersahabat, dan suasana yang bikin betah.
+          </p>
+          <p class="text-center hidden md:block">
+          </p>
+        </div>
+      </div>
+      <!-- end of about us section -->
+
+       <!-- product section -->
+        <div id="product" class="p-5">
+            <div class="container mx-auto space-y-10">
+              <!-- brekfast menu-->
+              <div>
+                <h2 class="text-center text-2xl mb-5"> Drinks Menu</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+                  <div class="w-full aspect-square">
+                   <img src="images/kopi.jpg.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Kopi Hitam [ 4.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/capucino.jpg.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    ice Cappucino
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/kopi_susus.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Ice Kopi Susu [ 5.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/ice_milo.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Ice Milo [ 6.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/tea tarik.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Tea Tarik [ 5.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images\amerikano.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Ice Americano [ 5.000 ]
+                   </p>
+                 </div>
+                 </div>
+                 </div>
+                 <!-- lunch menu -->
+                   <div>
+                <h2 class="text-center text-2xl mb-5">Snack Menu</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+                  <div class="w-full aspect-square">
+                   <img src="images/seblak_baru.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Seblak [ 10.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/mie kuah.jpg.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Mie Nyemek [ 5.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/mie_goreng.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Mie Goreng [ 5.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/ceker_jeletet.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Ceker Jeletet [ 5.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/sate sosis.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Sate Sosis [ 1.000 ]
+                   </p>
+                </div>
+                <div class="w-full aspect-square">
+                   <img src="images/gorengan.jpg" class="w-full h-full object-cover" alt="">
+                   <p class="text-center text-slate-700 my-3">
+                    Gorengan [ 1.000 ]
+                   </p>
+                 </div>
+                 </div>
+                 </div>
+                 </div>
+                </div>
+        <!-- and of produck section -->
+
+        <!-- Contact us section -->
+        <div id="contact" class="p-5 bg-yellow-800">
+          <h2 class="text-center text-white text-2xl mb-8">📞MAU PESAN? Hubungi Kami</h2>
+          <div class="grid grid-cols-1 sm:grid gap-5">
+             <div>
+              <p class="text-justify text-white">
+                📍 Alamat: Jl.HOS. Cokroningrat Kauman, kec. Nganjuk
+              </p>
+             </div>
+             <div>
+              <p class="text-justify text-white">
+                📞 WhatsApp: 6282256109991
+              </p>
+             </div>
+             <div>
+              <p class="text-justify text-white">
+                🕒 Jam Buka: Setiap hari 19.00 – 23.30
+
+              </p>
+             </div>
+             <div class="bg-white p-5 rounded-lg">
+              <form action="#">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-5">
+                  <div>
+                    <label class="block" for="FirstNamae">First Name:</label>
+                    <input id="firstName" class="block bg-slate-200 w-full p-2" type="text">
+                  </div>
+                  <div>
+                    <label class="block" for="last name">Last Name:</label>
+                    <input id="lastName" class="block bg-slate-200 w-full p-2" type="text">
+                  </div>
+                </div>
+                <div>
+                  <div>
+                    <label class="block" for="email">Email:</label>
+                    <input id="email" class="block bg-slate-200 w-full p-2" type="text">
+                  </div>
+                </div>
+                <div>
+                  <div>
+                    <label class="block" for="message">Message:</label>
+                    <textarea id="message" class="bg-slate-200 w-full p-2"></textarea>
+                  </div>
+                </div>
+                <div class="mt-2">
+                  <button type="button"
+                    onclick="kirimWA()"
+                    class="py-1 px-3 bg-yellow-800 text-white">Send</button>
+                </div>
+              </form>
+             </div>
+          </div>
+        </div>
+         <!-- and of  Contack us section -->
+
+         <script>
+function kirimWA() {
+    // Ambil nilai form
+    var firstName = document.getElementById("firstName").value.trim();
+    var lastName = document.getElementById("lastName").value.trim();
+    var email = document.getElementById("email").value.trim();
+    var message = document.getElementById("message").value.trim();
+    
+    // Validasi
+    if (!firstName || !message) {
+        alert("Mohon isi nama depan dan pesan minimal!");
+        return;
+    }
+    
+    // Format nomor WA (pastikan format benar)
+    var nomorWA = "6282256109991"; // Format: 62 untuk Indonesia
+    
+    // Format teks pesanan yang lebih informatif
+    var teks = 
+        "🛒 *PESANAN DARI WEBSITE Y.CAFFE* 🛒\n\n" +
+        "📋 *Detail Pemesan:*\n" +
+        "• Nama: " + firstName + " " + lastName + "\n" +
+        "• Email: " + (email || "Tidak diisi") + "\n\n" +
+        "✏️ *Pesanan:*\n" + message + "\n\n" +
+        "📞 *Info Warkop Seduluran:*\n" +
+        "• Alamat: Jl.HOS. Cokroningrat Kauman, kec. Nganjuk\n" +
+        "• Jam Buka: 19.00 – 23.30\n" +
+        "• WhatsApp: 6282256109991";
+    
+    // Encode untuk URL WhatsApp
+    var urlWA = "https://wa.me/" + nomorWA + "?text=" + encodeURIComponent(teks);
+    
+    // Buka WhatsApp
+    window.open(urlWA, "_blank");
+    
+    // Reset form setelah mengirim
+    document.getElementById("contactForm").reset();
+}
+</script>
+  </body>
+</html>
